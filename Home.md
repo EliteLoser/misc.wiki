@@ -2,5 +2,5 @@ Welcome to the misc wiki!
 
 # STDockerPS
 
-[[Image:/stdockerps.png]]
+[[https://github.com/EliteLoser/misc/blob/master/stdockerps.png|alt=STDockerPS]]
 
