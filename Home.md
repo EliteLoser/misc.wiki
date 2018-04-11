@@ -10,5 +10,5 @@ To install for your user only (no elevation required):
 
 `Install-Module -Name STDockerPS -Scope CurrentUser`
 
-[[https://github.com/EliteLoser/misc/blob/master/stdockerps.png|alt=STDockerPS]]
+[[https://github.com/EliteLoser/misc/blob/master/img/stdockerps.png|alt=STDockerPS]]
 
